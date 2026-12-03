@@ -1,1 +1,1 @@
-{"version":"3.50.161","notes":"- Friends: if your account moved online and Friends said it wasn't available, it now asks for your password once to finish setting up, and then works. - Discover: Oldest first starts with the oldest cards again (World Ch"}
+{"version":"3.50.162","notes":"- Discover: + and - change the count right away (no more lag or the count jumping back), and a number box between them sets the count; the games picker now sits beside Sort. - Discover: a new 'Hide cases & multi-packs' c"}
