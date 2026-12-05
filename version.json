@@ -1,1 +1,1 @@
-{"version":"3.50.164","notes":"- Portfolios: when you move items, you choose how many of each stack go. The ones that move keep their price paid and date. Works for sealed products too. - Settings has a Membership page. Premium is on its way: more too"}
+{"version":"3.50.165","notes":"- Portfolios: when you mark items as investment or personal, you choose how many of each stack get the mark (for example 4 personal and 4 investment out of 8). The rest stay as they are."}
