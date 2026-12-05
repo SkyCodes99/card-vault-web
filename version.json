@@ -1,1 +1,1 @@
-{"version":"3.50.165","notes":"- Portfolios: when you mark items as investment or personal, you choose how many of each stack get the mark (for example 4 personal and 4 investment out of 8). The rest stay as they are."}
+{"version":"3.50.166","notes":"- Portfolios: \\\"How many of each\\\" shows each picked item with its total and lets you type how many are personal and how many are an investment; the rest are neither. Change the numbers any time to swap them. - Portfolio"}
