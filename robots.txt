@@ -45,3 +45,6 @@ Disallow: /preview/
 Disallow: /v1/
 Disallow: /v2/
 Allow: /
+
+# (the build writes this line from ui/src/site.js SITE_URL: ui/build/pwa.js robotsWithSitemap)
+Sitemap: https://gottacollectemall.online/sitemap.xml
