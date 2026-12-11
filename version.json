@@ -1,1 +1,1 @@
-{"version":"3.50.173","notes":"- Export for TCGplayer: every card now gets its TCGplayer number, so the file uploads as it is. Only copies you have not sent before go in (no doubles, on any device), you can add them straight into your own TCGplayer fi"}
+{"version":"3.50.174","notes":"- Main portfolio: a new name now shows on every device right away (an older name no longer comes back after a sync). - Picture checks for invited helpers. - Scanner: when it is less than 97% sure of a card, it asks you t"}
