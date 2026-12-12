@@ -1,1 +1,1 @@
-{"version":"3.50.176","notes":"- 2-step sign-in now works on the website too: set it up, turn it on or turn it off from Account, and the page shows whether it's on. The QR code is drawn on your own device. - Updating the desktop app can no longer get "}
+{"version":"3.50.177","notes":"- Give any item you own a price of your own: it is used in your totals and value graph from that day, only you see it, and \\\"Use market price again\\\" puts the market price back. - Prices with a source: people the owner t"}
